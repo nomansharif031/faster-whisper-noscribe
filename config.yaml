@@ -1,0 +1,21 @@
+# config.yaml
+model:
+  size: base
+  device: auto
+  language: de
+
+audio:
+  sample_rate: 16000
+  chunk_length: 30
+
+youtube_urls:
+  - "https://www.youtube.com/watch?v=5NAYCdU0uAg"  # German interview example
+  - "https://www.youtube.com/watch?v=WgTMe_ssq5A"  # Another German interview
+
+evaluation:
+  wer_threshold: 0.2
+  generate_sample_gt: false
+
+paths:
+  data_dir: "data/sample_data"
+  results_dir: "results"

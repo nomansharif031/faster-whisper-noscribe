@@ -1,0 +1,11 @@
+openai-whisper
+torch
+torchaudio
+jiwer
+pytube
+pydub
+numpy
+tqdm
+youtube-transcript-api
+ffmpeg-python
+pyyaml
